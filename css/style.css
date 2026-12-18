@@ -50,7 +50,8 @@ h1{font-size:clamp(2.4rem,10vw,5rem);font-weight:800}h1 span{color:var(--brand);
 .chip.on{background:var(--brand);border-color:var(--brand);color:var(--on)}
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 360px));
+  justify-content: center;
   gap: 18px;
 }
 .proj{padding:0;overflow:hidden;display:flex;flex-direction:column}
