@@ -13,12 +13,15 @@
 <script src="js/script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html">Francis<span>.</span></a>
-  <button id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <button id="burger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav">
+  <span aria-hidden="true">☰</span>
+</button>
   <nav id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="projects.html" class="on" aria-current="page">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a></nav>
 </div></header>
-<main>
+<main id="main-content">
 <section class="page-title"><div class="wrap">
   <p class="eyebrow">Portfolio</p>
   <h1>Things I’ve built</h1>
