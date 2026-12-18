@@ -42,7 +42,9 @@ if (form) {
       if (!value) return "Please enter your email address.";
       return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? "" : "Please enter a valid email, like name@example.com.";
     }
-    return value.length < 10 ? "Please write a message of at least 10 characters." : "";
+    if (value.length < 10) return "Please write a message of at least 10 characters.";
+if (value.length > 1000) return "Your message must not exceed 1000 characters.";
+return "";
   }
 
   function showError(input) {
