@@ -14,11 +14,16 @@ const burger = document.getElementById("burger");
 const nav = document.getElementById("nav");
 if (burger && nav) {
   function setMenu(open) {
-    nav.classList.toggle("open", open);
-    burger.textContent = open ? "✕" : "☰";
-    burger.setAttribute("aria-expanded", open);
-    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  nav.classList.toggle("open", open);
+
+  const icon = burger.querySelector("span");
+  if (icon) {
+    icon.textContent = open ? "✕" : "☰";
   }
+
+  burger.setAttribute("aria-expanded", open);
+  burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+}
   burger.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
   nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => setMenu(false)));
   document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
