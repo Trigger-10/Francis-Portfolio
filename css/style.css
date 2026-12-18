@@ -7,9 +7,9 @@ a{color:inherit;text-decoration:none}[hidden]{display:none!important}
 .wrap
   {
     max-width:1000px;
-    width: 100%
+    width: 100%;
     margin:0 auto;
-    padding:0 20px
+    padding:0 20px;
 }
 
 img {
@@ -147,4 +147,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offs
 
 .skip-link:focus {
   top: 12px;
+}
+
+.hero > .wrap {
+width: 100%;
+text-align: center;
+
 }
