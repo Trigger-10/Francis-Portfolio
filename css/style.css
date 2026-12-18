@@ -121,3 +121,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offs
 .err{color:#ff9b9b;font-size:.9rem;margin:6px 0 0}
 .status{margin:14px 0 0;color:var(--ink);font-weight:500}.note{font-size:.88rem;margin:10px 0 0}
 .pb h2{font-size:1.4rem;margin:0}.more{margin-top:28px}
+
+.field input,
+.field textarea {
+  min-width: 0;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 140px;
+}
