@@ -55,7 +55,14 @@ return "";
   }
 
   const fields = [...form.querySelectorAll("input, textarea")];
-  fields.forEach(f => f.addEventListener("blur", () => showError(f)));
+  fields.forEach(f => {
+  f.addEventListener("blur", () => showError(f));
+  f.addEventListener("input", () => {
+    if (f.getAttribute("aria-invalid") === "true") {
+      showError(f);
+    }
+  });
+});
 
   form.addEventListener("submit", e => {
     e.preventDefault();
