@@ -33,7 +33,6 @@ if (burger && nav) {
 const form = document.getElementById("contactForm");
 if (form) {
   const status = document.getElementById("formStatus");
-  if (!status) return;
 
   // Returns an error message, or "" if the value is fine
   function getError(input) {
